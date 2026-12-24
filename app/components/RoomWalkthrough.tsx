@@ -1860,7 +1860,7 @@ export default function RoomWalkthrough() {
                       <ArrowRight size={14} strokeWidth={1.8} />
                     </button>
                     <p className="mt-3 text-center text-[11px] text-ink-soft">
-                      No payment taken on this site.
+                      No payment taken here.
                     </p>
                   </>
                 )}
